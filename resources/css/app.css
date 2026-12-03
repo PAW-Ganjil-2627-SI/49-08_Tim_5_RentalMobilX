@@ -1,0 +1,55 @@
+body {
+    background-color: #f4f7f6;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.custom-header {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: white;
+    border-radius: 12px 12px 0 0;
+}
+
+.card {
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.table th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+}
+
+
+.btn-back-elegant {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #ffffff;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-back-elegant svg {
+    transition: transform 0.25s ease;
+}
+
+.btn-back-elegant:hover {
+    background-color: #1e293b;
+    color: #ffffff;
+    border-color: #1e293b;
+    box-shadow: 0 6px 14px rgba(15, 23, 42, 0.12);
+    transform: translateY(-1px);
+}
+
+.btn-back-elegant:hover svg {
+    transform: translateX(-4px);
+}
