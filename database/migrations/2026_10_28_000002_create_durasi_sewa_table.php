@@ -1,0 +1,3 @@
+<?php
+use Illuminate\Database\Migrations\Migration; use Illuminate\Database\Schema\Blueprint; use Illuminate\Support\Facades\Schema;
+return new class extends Migration { public function up(): void { Schema::create('durasi_sewa',function(Blueprint $table){$table->increments('id_durasi');$table->unsignedInteger('id_paket');$table->string('label',50);$table->unsignedInteger('jumlah_hari');$table->decimal('diskon_persen',5,2)->default(0);$table->foreign('id_paket')->references('id_paket')->on('paket_sewa')->cascadeOnDelete();}); } public function down(): void { Schema::dropIfExists('durasi_sewa'); } };

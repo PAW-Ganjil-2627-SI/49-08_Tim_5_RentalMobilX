@@ -1,0 +1,3 @@
+<?php
+use Illuminate\Database\Migrations\Migration; use Illuminate\Database\Schema\Blueprint; use Illuminate\Support\Facades\Schema;
+return new class extends Migration { public function up(): void { Schema::create('paket_sewa',function(Blueprint $table){$table->increments('id_paket');$table->string('nama_paket',50)->unique();$table->text('deskripsi')->nullable();$table->boolean('termasuk_sopir')->default(false);$table->boolean('termasuk_bbm')->default(false);$table->unsignedInteger('batas_km_per_hari')->nullable();$table->decimal('biaya_tambahan_per_hari',12,2)->default(0);$table->boolean('aktif')->default(true);$table->timestamp('dibuat_pada')->useCurrent();}); } public function down(): void { Schema::dropIfExists('paket_sewa'); } };
